@@ -36,4 +36,3 @@ mechanism provided by the service. The following objectives have been set for ac
  Application to evaluate the payment platform functionalities (Implement use case for proof of
 work, i.e. **Carpooling Application**)
 
-![Registration/ login](https://github.com/umayanga123/scpp_android_node/blob/master/app/src/main/res/drawable/login2.JPG)                ![Main Menu](https://github.com/umayanga123/scpp_android_node/blob/master/app/src/main/res/drawable/main%20menu.JPG)
